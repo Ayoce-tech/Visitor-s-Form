@@ -1,0 +1,26 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 40px;
+    background: #eee;
+}
+
+.container{
+    background: white;
+    padding: 50px;
+    max-width: 600px;
+    margin: auto;
+}
+
+#visitorForm{
+    padding-right: 20px;
+}
+input,select,button{
+    padding: 10px;
+    margin: 5px 0;
+    width: 100%;
+}
+
+li{
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}

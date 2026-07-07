@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visitor`s Form</title>
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Total Visitors:<span id="count">0</span></h2>
+        <form id="visitorForm">
+            <input id="name" type="text" placeholder="Visitors Name" required>
+
+            <select id="department">
+                <option>IT</option>
+                <option>HR</option>
+                <option>Finance</option>
+                <option>Admin</option>
+                <option>Marketing</option>
+                <option>Security</option>
+            </select>
+
+            <button type="submit">Check In</button>
+        </form>
+
+        <ul id="visitorList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
